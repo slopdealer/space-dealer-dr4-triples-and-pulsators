@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "All-Sky Gaia DR4 Hierarchical Eclipsing Triples, Binary Pulsator Orbits, and the 81.1% Pulsation-Solution Contamination Systematic (AS-032)"
+message: "If you use these catalogs, pulsation-contamination audit tables, or verification scripts, please cite this study."
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: 2026-12-07
+version: 1.0.0
+license: MIT
+url: "https://slopdealer.com/research/papers/as-032/"
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-triples-and-pulsators"

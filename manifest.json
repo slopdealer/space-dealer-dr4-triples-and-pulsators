@@ -1,0 +1,69 @@
+{
+  "study_id": "AS-032",
+  "title": "All-Sky Gaia DR4 Hierarchical Eclipsing Triples, Binary Pulsator Orbits, and the 81.1% Pulsation-Solution Contamination Systematic (AS-032)",
+  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "date": "2026-12-07",
+  "file_count": 12,
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 2262,
+      "sha256": "331e19218d543cfe89565da8897776c9c6137a57e315d279ec593efcba9500a9"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 646,
+      "sha256": "64fbdf6cd52f20e7c408a965343d7eb9af0b2b0e61fdafaca4fafcd16b52bab4"
+    },
+    {
+      "path": "figures/fig1_triples_hierarchy_and_pulsation_audit.png",
+      "bytes": 1233060,
+      "sha256": "e2eb9d91abf9c1330c07f7c882015940b9bac5b53fc1a2faf7727ecafaafa48b"
+    },
+    {
+      "path": "figures/fig2_live_tess_eclipses_and_pulsators_gallery.png",
+      "bytes": 2470790,
+      "sha256": "2641128096eb892d76e86c6c996373bcfbb34973aeae80f5a398caee4de6fd34"
+    },
+    {
+      "path": "figures/gold12_triples_pulsators_cutout_sheet.png",
+      "bytes": 2319447,
+      "sha256": "d73b21c17331a876243137d66b42ff4872547fde668cd3899c7e6cde5f212f50"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1116,
+      "sha256": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 32426,
+      "sha256": "385c2b8d52a40777c618dead37091ea72e2d00f0bf8fa52fe1b6a2b6b672789f"
+    },
+    {
+      "path": "tables/as032_eb_triples_enriched_120.csv",
+      "bytes": 58094,
+      "sha256": "8ef8b4d9cb966c23a6b3f733fdd53ddacef0ab6e2c0600ba2909450896f974ed"
+    },
+    {
+      "path": "tables/as032_pulsation_systematic_audit.csv",
+      "bytes": 1641,
+      "sha256": "d611a541eb98da5bf1f6d162a571f0a13d1fb5393d9484be416356fd6159a8c9"
+    },
+    {
+      "path": "tables/as032_pulsator_orbits_339_clean.csv",
+      "bytes": 173099,
+      "sha256": "47716ef4260b2435f8146883e361d66bed60cc2c2995ef766df8e750bef34f56"
+    },
+    {
+      "path": "tables/gold12_triples_and_pulsators.csv",
+      "bytes": 5723,
+      "sha256": "beba913b1c74288cef2f1a032d4539c5a99214df4d8b291d7437c11cb81ba28e"
+    },
+    {
+      "path": "verify_as032.py",
+      "bytes": 12560,
+      "sha256": "4b33576e0c40daf27488ff4c93de458f3bf3d531a3ba2665a7d50f8c5e9d97d2"
+    }
+  ]
+}

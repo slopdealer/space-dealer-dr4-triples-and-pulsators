@@ -4,6 +4,8 @@
 **Study ID:** `AS-032` | **Paper:** https://slopdealer.com/research/papers/as-032/ | **Published:** 2026-12-07
 
 
+> **Correction notice (9 December 2026).** 2 objects are relabelled after a SIMBAD re-check; prior designations are credited for 7 catalogued objects. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Abstract
 
 Many stars do not live alone: close pairs of eclipsing stars frequently orbit a distant third star or even a second close binary, while classical Cepheid and RR Lyrae pulsating standard candles occasionally carry massive invisible companions that distort their astrometry and radial velocities. Using the complete all-sky Gaia Data Release 4 (DR4) archive, we investigate both populations in a unified time-domain and astrometric study, vetting every top survivor directly against live NASA TESS light curves, `eROSITA eRASS1` soft X-rays, `CatWISE2020`/`AllWISE`/`2MASS` infrared photometry, `AAVSO VSX`, `SIMBAD`, Gaia neighbor catalogs, and `30" x 30"` optical sky cutouts (`LS-DR10`, `PS1-gri`, and `DSS2-Red`).
@@ -134,3 +136,19 @@ This research makes use of public archival data from the European Space Agency (
 ## Changelog
 
 - **2026-12-07:** Initial publication of `AS-032` (all-sky audit of `2,603` Gaia DR4 hierarchical eclipsing triples and `1,791` pulsator entries in `nss_two_body_orbit`, quantification of the `81.1%` `Pulsation`-solution and `88.3%` total non-orbital contamination systematics, live NASA TESS confirmation of uncatalogued double-eclipsing X-ray `2+2(+1)` quadruple `DR4 3512835476313571072`, and Gold 12 visually verified catalog).
+
+## Correction notice (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 9 objects with a specific SIMBAD type or at least five references: **2** are already known in the literature as the same kind of object and are now listed as independent recoveries, not discoveries; **7** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. Objects marked as named in the original text were already identified by a prior designation in this paper; for those, only the catalogue label changes. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `6410494364389396992` | J215830.1-590043 | * kap01 Ind | spectroscopic binary | 82 | **Known Object (Independent Recovery).** Already in the literature as BG Ind, doubly eclipsing compact hierarchical quadruple (SIMBAD: * kap01 Ind, 82 references). This row is an independent recovery, not a new discovery. Named in the original text as kap01 Ind. |
+| `4698677699085921536` | J013600.9-664336 | HD 10040 | spectroscopic binary | 10 | **Known Object (Independent Recovery).** Already in the literature as TESS eclipsing binary and Gaia DR3 compact hierarchical triple candidate (SIMBAD: HD 10040, 10 references). This row is an independent recovery, not a new discovery. Named in the original text as HD 10040. |
+| `5258280842214814336` | J100813.9-585636 | ASAS J100814-5856.6 | classical Cepheid | 11 | Status unchanged. Named in the original text as ASAS J100814-5856.6. |
+| `5406720409514852352` | J101044.9-500934 | ASAS J101045-5009.6 | classical Cepheid | 11 | Status unchanged. Named in the original text as ASAS J101045-5009.6. |
+| `2920857385134567680` | J065854.1-253420 | ASAS J065854-2534.3 | spectroscopic binary | 8 | Status unchanged. Named in the original text as ASAS J065854-2534.3. |
+| `6761157690858788864` | J184925.1-302109 | OGLE BLG-RRLYR-37250 | RR Lyrae variable | 6 | Status unchanged. |
+| `2023647165192089856` | J190936.7+245019 | ATO J287.4030+24.8387 | W Virginis variable | 4 | Status unchanged. |
+| `6110989905250548480` | J140640.4-402957 | NSV 6551 | RR Lyrae variable | 1 | Status unchanged. Named in the original text as NSV 6551. |
+| `4322674031257647744` | J192251.6+170143 | TYC 1604-1130-1 | spectroscopic binary | 1 | Status unchanged. Named in the original text as TYC 1604-1130-1. |

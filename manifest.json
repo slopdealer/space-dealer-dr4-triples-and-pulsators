@@ -7,13 +7,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2262,
-      "sha256": "331e19218d543cfe89565da8897776c9c6137a57e315d279ec593efcba9500a9"
+      "bytes": 2271,
+      "sha256": "135c09ec4f3f962380365852db65731ec3a041fdb6ba4c10e2f1dc57a3b24a00"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 646,
-      "sha256": "64fbdf6cd52f20e7c408a965343d7eb9af0b2b0e61fdafaca4fafcd16b52bab4"
+      "bytes": 655,
+      "sha256": "87982b37fca716673c5524aafe33141e9628ce0a660861b036c4d93bfb8cce2a"
     },
     {
       "path": "figures/fig1_triples_hierarchy_and_pulsation_audit.png",
@@ -37,8 +37,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 37035,
-      "sha256": "1b26234db755401efbc61a0b18c3cc08107be3cc453620a7914591f1bab2929a"
+      "bytes": 37379,
+      "sha256": "3f811bc8462eefb81c3850ce27f1b9a2215bfc39f5adee36f7376ad4ba5d50bd"
     },
     {
       "path": "tables/as032_eb_triples_enriched_120.csv",

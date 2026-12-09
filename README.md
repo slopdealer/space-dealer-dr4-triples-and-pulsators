@@ -10,6 +10,8 @@
 
 > **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
 
+> **Standard checks notice (9 December 2026).** 1 object is relabelled after standard astronomical checks; a note is added for 1 object. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Abstract
 
 Many stars do not live alone: close pairs of eclipsing stars frequently orbit a distant third star or even a second close binary, while classical Cepheid and RR Lyrae pulsating standard candles occasionally carry massive invisible companions that distort their astrometry and radial velocities. Using the complete all-sky Gaia Data Release 4 (DR4) archive, we investigate both populations in a unified time-domain and astrometric study, vetting every top survivor directly against live NASA TESS light curves, `eROSITA eRASS1` soft X-rays, `CatWISE2020`/`AllWISE`/`2MASS` infrared photometry, `AAVSO VSX`, `SIMBAD`, Gaia neighbor catalogs, and `30" x 30"` optical sky cutouts (`LS-DR10`, `PS1-gri`, and `DSS2-Red`).
@@ -166,3 +168,12 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 | `2023647165192089856` | J190936.7+245019 | ATO J287.4030+24.8387 | W Virginis variable | 4 | Status unchanged. |
 | `6110989905250548480` | J140640.4-402957 | NSV 6551 | RR Lyrae variable | 1 | Status unchanged. Named in the original text as NSV 6551. |
 | `4322674031257647744` | J192251.6+170143 | TYC 1604-1130-1 | spectroscopic binary | 1 | Status unchanged. Named in the original text as TYC 1604-1130-1. |
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 2 objects of this study are affected: **1** is now listed as an independent recovery of an object in a published catalogue; for **1** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `1941073708805896832` | J231140.2+451915 | **Known Object (Independent Recovery)** (was Gold Discovery) | Catalogued in SIMBAD as TYC 3623-1464-1 (star, 0 references). A neighbouring Gaia source lies 2.2 arcsec away (0.75 mag fainter), close enough for blended light to affect this object's photometry. This star is in the Mueller-Horn et al. (2026, A&A 709, A62) catalogue of Gaia DR3 dormant compact-object binary candidates (main-sequence sample), which infers a companion of 4.43 (+3.28, -1.89) solar masses from the Gaia DR3 velocity scatter. |
+| `6110989905250548480` | J140640.4-402957 | Unchanged: Gold Discovery | Known RRab star (Torrealba et al. 2015); the 1,434-day orbit is new but fails the Gaia orbit reliability cut on parallax significance (8.1 against 13.9 needed). The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 8.1 against 13.9 needed), so it is a lower-confidence orbit. |

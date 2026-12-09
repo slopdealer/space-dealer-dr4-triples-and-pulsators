@@ -6,6 +6,8 @@
 
 > **Correction notice (9 December 2026).** 2 objects are relabelled after a SIMBAD re-check; prior designations are credited for 7 catalogued objects. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
+
 ## Abstract
 
 Many stars do not live alone: close pairs of eclipsing stars frequently orbit a distant third star or even a second close binary, while classical Cepheid and RR Lyrae pulsating standard candles occasionally carry massive invisible companions that distort their astrometry and radial velocities. Using the complete all-sky Gaia Data Release 4 (DR4) archive, we investigate both populations in a unified time-domain and astrometric study, vetting every top survivor directly against live NASA TESS light curves, `eROSITA eRASS1` soft X-rays, `CatWISE2020`/`AllWISE`/`2MASS` infrared photometry, `AAVSO VSX`, `SIMBAD`, Gaia neighbor catalogs, and `30" x 30"` optical sky cutouts (`LS-DR10`, `PS1-gri`, and `DSS2-Red`).
@@ -104,6 +106,16 @@ Concrete telescope follow-up priorities are:
 2. **UV Excess and Radial-Velocity Follow-Up of the Dark-Companion Cepheids (`DR4 5258280842214814336`, `DR4 2023647165192089856`, `DR4 5406720409514852352`):** `HST/COS` or `Swift/UVOT` far-UV photometry combined with `2-4` epochs of optical echelle radial velocities (`CHIRON`, `MIKE`, `FIES`, `HRS`) will immediately distinguish a hot main-sequence B/A companion (UV-bright) or inner stellar binary (SB2/SB3 lines) from a genuinely dark stellar-mass black hole (`6.28 M_sun`), lower-mass-gap remnant (`3.29 M_sun`), or neutron star (`1.80 M_sun`).
 3. **Spectroscopic Orbit Confirmation of Halo RR Lyrae Binaries `DR4 6110989905250548480` (`V1934 Cen`) and `DR4 6761157690858788864`:** Quarterly `G = 13.7-13.8` medium-resolution radial-velocity monitoring (`VLT/X-shooter`, `Magellan/MagE`, `SALT/RSS`) averaged over pulsation phase can confirm the `1434 d` and `1637 d` orbital velocity curves and test whether these halo pulsators host heavy white dwarfs or quiescent neutron stars.
 4. **Full Spectroscopic Characterization of the Uncatalogued Non-VSX Triples (`DR4 1941073708805896832`, `DR4 1866912508511597056`, `DR4 4322674031257647744`):** Bright (`G = 10.8-11.9`) northern targets ideal for 1-2 m echelle monitoring (`TRES`, `FIES`, `HERMES`) to measure absolute stellar radii and masses across three-body architectures.
+
+## Further catalogue entries (9 December 2026)
+
+The SIMBAD re-check recorded elsewhere in this file searched within 3 arcseconds of the Gaia 2016 position. That radius misses stars with large proper motions, and that re-check did not include the variable-star catalogues. A further check run on the same day found the additional entries below. The check searched SIMBAD at the year-2000 position of each star and matched positions against AAVSO VSX, the ASAS-SN variable star catalogue, the ZTF catalogue of periodic variables (Chen et al. 2020) and the Multiple Star Catalog (Tokovinin 2018).
+
+Where the text above describes one of these objects as uncatalogued, new, absent from VSX or unclassified, this table supersedes that description. The measurements reported in this study are not changed by this section.
+
+| Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
+|---|---|---|---|---|---|
+| `3512835476313571072` | J122212.4-241329 | MSC 12222-2413 (component A; TIC 204698586) | Multiple Star Catalog | 4 components listed | 0.09 |
 
 ## 5. Data Availability and Reproducibility
 

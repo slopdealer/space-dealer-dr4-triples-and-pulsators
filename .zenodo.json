@@ -1,7 +1,7 @@
 {
   "title": "Pulsation-Period Leaks in Gaia DR4 Binary Solutions for RR Lyrae and Cepheids, with Hierarchical Eclipsing Multiples Recovered and Extended (AS-032)",
   "upload_type": "dataset",
-  "description": "Open-data archive for Space Dealer Astronomy Study AS-032 (Slop Dealer Research Institute, Perth, WA, Australia). An all-sky Gaia DR4 study combining 2,603 hierarchical eclipsing triples (vari_eclipsing_binary cross-matched with nss_two_body_orbit and nss_multiple_orbits) and all 1,791 pulsating RR Lyrae (601) and Cepheid (1,190) matches in gaiadr4.nss_two_body_orbit, vetted with live NASA TESS SPOC/TESS-SPOC/QLP light curves, eROSITA eRASS1 soft X-rays, IRSA infrared photometry (CatWISE2020, AllWISE, 2MASS), AAVSO VSX, SIMBAD, Gaia neighbor catalogs, and 30x30 arcsec optical cutouts (LS-DR10, PS1-gri, DSS2-Red). Key results: (1) 81.07% (1,452/1,791) of Gaia DR4 pulsator orbit rows are radial-velocity Pulsation solutions (86.69% of RR Lyrae, 78.24% of Cepheids), rising to 88.33% (1,582/1,791) once leaked SB1 pulsation fits and 2x-period EclipsingBinary aliases are removed, isolating 209 clean single-row (plus 3 dual-row) true orbital binary pulsators; (2) live 2-minute NASA TESS SPOC photometry confirms uncatalogued non-VSX eRASS1 X-ray source DR4 3512835476313571072 (CD-23 10514) as a double-eclipsing 2+2(+1) quadruple (0.8438 d + 11.0104 d eclipsing pairs in an 809-813 d astrometric+SB1SB1 outer orbit); and (3) a Gold 12 visually verified, isolated, live-TESS-confirmed catalog of 7 hierarchical eclipsing triples/quadruples and 5 dark-companion orbital Cepheids and RR Lyrae. Full paper: https://slopdealer.com/research/papers/as-032/",
+  "description": "Matches 1,791 RR Lyrae and Cepheids to Gaia DR4 two-body solutions: 1,452 carry the Pulsation solution type, which the Gaia pipeline assigns deliberately, but 111 of 184 SB1 and all 14 eclipsing-binary solutions sit at the pulsation period or twice it and are pulsation signals labelled as binaries. Cross-matching 2,603 Gaia DR4 eclipsing binaries with outer orbits recovers hierarchical multiples that are mostly already known, including the doubly eclipsing quadruples CD-23 10514 (Kostov et al. 2022) and BG Ind (Borkovits et al. 2021), to which Gaia DR4 adds outer-orbit periods. Companion masses of about 1 to 6 solar masses around five pulsating stars come from single Gaia orbit models; one conflicts with a published 2,459-day spectroscopic orbit and two fail the published orbit reliability cut, so none is yet a confirmed dark companion. Version 1.1.0 (2026-12-09) carries the revised title and summary, a correction notice with cross-references to earlier work and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-032/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -29,5 +29,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "publication_date": "2026-12-09"
 }

@@ -7,13 +7,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2271,
-      "sha256": "135c09ec4f3f962380365852db65731ec3a041fdb6ba4c10e2f1dc57a3b24a00"
+      "bytes": 1980,
+      "sha256": "f7d4b802dc215f475eeb3cd4d77c18644a3b0d4dee9be0d74c3676d16de847ef"
     },
     {
       "path": "CITATION.cff",
       "bytes": 655,
-      "sha256": "87982b37fca716673c5524aafe33141e9628ce0a660861b036c4d93bfb8cce2a"
+      "sha256": "d4af68b708c236d957596ed5ac3207a9d9a9109c9fd7e1d3e7a0a71ffecd69c7"
     },
     {
       "path": "figures/fig1_triples_hierarchy_and_pulsation_audit.png",

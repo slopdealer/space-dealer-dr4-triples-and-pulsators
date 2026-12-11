@@ -113,11 +113,11 @@ def main() -> int:
     min_std = min(float(r["cutout_pixel_std"]) for r in gold)
     check("07_gold12_cutouts_nonblank", min_std >= 40.0, f"12/12 non-blank cutouts (min pixel_std={min_std:.2f} >= 8.0 gate)", results)
 
-    # 8. Gold 12 eROSITA eRASS1 X-ray detections (4/12) and non-VSX uncatalogued multiples (4/12)
+    # 8. Gold 12 eROSITA eRASS1 X-ray detections (4/12) and multiples without a VSX match (4/12)
     n_xray = sum(1 for r in gold if r["erass1_flux_cgs"].strip() != "")
     n_nonvsx = sum(1 for r in gold if r["vsx_name"].strip() == "")
     check("08_gold12_xray_and_nonvsx", n_xray == 4 and n_nonvsx == 4,
-          f"eRASS1 X-ray={n_xray}/12, non-VSX uncatalogued={n_nonvsx}/12", results)
+          f"eRASS1 X-ray={n_xray}/12, without a VSX match={n_nonvsx}/12", results)
 
     # 9. Track A Gold 5 dark/compact-companion invariants
     ta_rows = [r for r in gold if r["category"].startswith("Track_A")]
@@ -160,8 +160,12 @@ def main() -> int:
     n_eb_x = sum(1 for r in eb120 if r["erass_name"].strip() != "")
     n_eb_nv = sum(1 for r in eb120 if r["vsx_name"].strip() == "")
     n_eb_iso = sum(1 for r in eb120 if int(r["env_n_within_3arcsec"]) == 0)
-    check("12_eb_triples_120_catalog", len(eb120) == 120 and n_eb_x == 20 and n_eb_nv == 14 and n_eb_iso == 120,
-          f"N={len(eb120)}, eRASS1={n_eb_x}, non-VSX={n_eb_nv}, iso3==0={n_eb_iso}/120", results)
+    matched = [r for r in eb120 if r["simbad_status_20261211"] == "matched"]
+    empty = [r for r in eb120 if r["simbad_status_20261211"] == "checked_empty"]
+    catalogue_ok = (len(matched) == 119 and len(empty) == 1 and not empty[0]["simbad_id"].strip()
+                    and all(r["simbad_id"].strip() and 0 <= float(r["simbad_sep"]) <= 5 for r in matched))
+    check("12_eb_triples_120_catalog", len(eb120) == 120 and n_eb_x == 20 and n_eb_nv == 14 and n_eb_iso == 120 and catalogue_ok,
+          f"N={len(eb120)}, eRASS1={n_eb_x}, non-VSX={n_eb_nv}, iso3==0={n_eb_iso}/120, SIMBAD counterparts={len(matched)}", results)
 
     # 13. 2+2 quadruple hierarchy invariants (#1 and #5)
     g_by_id = {int(r["source_id"]): r for r in gold}

@@ -37,13 +37,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 39560,
-      "sha256": "b6cac6ba920c44a2622e530aa8d828ed33c0a433bbd9c48b2e3cf4783dba9e11"
+      "bytes": 39954,
+      "sha256": "03a9bf5248a891fbdfb6a04f097fad290e049b8c4b1556e36af37f54755cb75d"
     },
     {
       "path": "tables/as032_eb_triples_enriched_120.csv",
-      "bytes": 58094,
-      "sha256": "8ef8b4d9cb966c23a6b3f733fdd53ddacef0ab6e2c0600ba2909450896f974ed"
+      "bytes": 61340,
+      "sha256": "039e8623e370ca02eb935c5d6bbdc8ceca3cee1934b72dc0c478b0d077ff930c"
     },
     {
       "path": "tables/as032_pulsation_systematic_audit.csv",
@@ -57,13 +57,13 @@
     },
     {
       "path": "tables/gold12_triples_and_pulsators.csv",
-      "bytes": 5723,
-      "sha256": "beba913b1c74288cef2f1a032d4539c5a99214df4d8b291d7437c11cb81ba28e"
+      "bytes": 5886,
+      "sha256": "d3d79b0fce5bb071df0493ebf5d39795f8c7bb1697c386b62074be5cc675f8c1"
     },
     {
       "path": "verify_as032.py",
-      "bytes": 12560,
-      "sha256": "4b33576e0c40daf27488ff4c93de458f3bf3d531a3ba2665a7d50f8c5e9d97d2"
+      "bytes": 12974,
+      "sha256": "de20fd1038999cc6cf5080d925f99f2804cf89d584210c5abc4cabf02db0237d"
     }
   ]
 }

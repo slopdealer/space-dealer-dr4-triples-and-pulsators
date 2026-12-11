@@ -1,5 +1,7 @@
 # Pulsation-Period Leaks in Gaia DR4 Binary Solutions for RR Lyrae and Cepheids, with Hierarchical Eclipsing Multiples Recovered and Extended (AS-032)
 
+Zenodo DOI (latest version): [10.5281/zenodo.24955440](https://doi.org/10.5281/zenodo.24955440)
+
 > **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  

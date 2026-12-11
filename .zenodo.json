@@ -1,7 +1,7 @@
 {
   "title": "Pulsation-Period Leaks in Gaia DR4 Binary Solutions for RR Lyrae and Cepheids, with Hierarchical Eclipsing Multiples Recovered and Extended (AS-032)",
   "upload_type": "dataset",
-  "description": "Matches 1,791 RR Lyrae and Cepheids to Gaia DR4 two-body solutions: 1,452 carry the Pulsation solution type, which the Gaia pipeline assigns deliberately, but 111 of 184 SB1 and all 14 eclipsing-binary solutions sit at the pulsation period or twice it and are pulsation signals labelled as binaries. Cross-matching 2,603 Gaia DR4 eclipsing binaries with outer orbits recovers hierarchical multiples that are mostly already known, including the doubly eclipsing quadruples CD-23 10514 (Kostov et al. 2022) and BG Ind (Borkovits et al. 2021), to which Gaia DR4 adds outer-orbit periods. Companion masses of about 1 to 6 solar masses around five pulsating stars come from single Gaia orbit models; one conflicts with a published 2,459-day spectroscopic orbit and two fail the published orbit reliability cut, so none is yet a confirmed dark companion. Version 1.1.0 (2026-12-09) carries the revised title and summary, a correction notice with cross-references to earlier work and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-032/",
+  "description": "Matches 1,791 RR Lyrae and Cepheids to Gaia DR4 two-body solutions: 1,452 carry the Pulsation solution type, which the Gaia pipeline assigns deliberately, but 111 of 184 SB1 and all 14 eclipsing-binary solutions sit at the pulsation period or twice it and are pulsation signals labelled as binaries. Cross-matching 2,603 Gaia DR4 eclipsing binaries with outer orbits recovers hierarchical multiples that are mostly already known, including the doubly eclipsing quadruples CD-23 10514 (Kostov et al. 2022) and BG Ind (Borkovits et al. 2021), to which Gaia DR4 adds outer-orbit periods. Companion masses of about 1 to 6 solar masses around five pulsating stars come from single Gaia orbit models; one conflicts with a published 2,459-day spectroscopic orbit and two fail the published orbit reliability cut, so none is yet a confirmed dark companion. The corrected table adds 59 SIMBAD counterparts. A SIMBAD counterpart is now reported for 119 of 120 rows. Identification of a source alone does not establish the proposed third component. Full paper: https://slopdealer.com/research/papers/as-032/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -30,5 +30,6 @@
       "scheme": "url"
     }
   ],
-  "publication_date": "2026-12-09"
+  "publication_date": "2026-12-11",
+  "version": "1.1.1"
 }
